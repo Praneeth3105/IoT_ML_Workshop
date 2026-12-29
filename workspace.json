@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-29T06:29:02.780Z",
+  "generatedAtEpochMs": 1798525742780,
+  "generator": {
+    "name": "Code Janitor",
+    "feature": "workspace-memory"
+  },
+  "handoffGuidance": [
+    "Read graphify-out/GRAPH_REPORT.md first for architecture and dependency questions.",
+    "Use workspace.json for machine-readable repo context before scanning broad parts of the repository.",
+    "Use graphify-out/WORKSPACE_MEMORY.md and workspacememory.md for human-readable handoff notes, recent changes, and Git-aware status."
+  ],
+  "workspace": {
+    "name": "IoT_ML_Workshop",
+    "root": "d:\\IoT_ML_Workshop",
+    "activeFile": null,
+    "refreshReason": "startup",
+    "outputFiles": {
+      "markdown": "graphify-out/WORKSPACE_MEMORY.md",
+      "markdownMirror": "workspacememory.md",
+      "structuredManifest": "workspace.json"
+    },
+    "suggestedStartingPoints": [],
+    "stats": {
+      "totalFiles": 15,
+      "topLevelAreas": [
+        {
+          "name": "[root]",
+          "count": 8
+        },
+        {
+          "name": "ESP32_Three_Sensor_Live_Dashboards",
+          "count": 4
+        },
+        {
+          "name": "NodeMCU_DHT11_Live_Dashboard",
+          "count": 1
+        },
+        {
+          "name": "NodeMCU_Soil_Moisture_Live_Dashboard",
+          "count": 1
+        },
+        {
+          "name": "NodeMCU_Ultrasonic_Live_Dashboard",
+          "count": 1
+        }
+      ],
+      "primaryFileTypes": [
+        {
+          "name": ".ino",
+          "count": 6
+        },
+        {
+          "name": ".csv",
+          "count": 3
+        },
+        {
+          "name": ".docx",
+          "count": 1
+        },
+        {
+          "name": ".ipynb",
+          "count": 1
+        },
+        {
+          "name": ".jpeg",
+          "count": 1
+        },
+        {
+          "name": ".pptx",
+          "count": 1
+        },
+        {
+          "name": ".txt",
+          "count": 1
+        },
+        {
+          "name": ".zip",
+          "count": 1
+        }
+      ],
+      "keyFiles": [],
+      "fileInventory": [
+        {
+          "path": "Day 1 – Internet of Things_ Fundamentals and Hands-on ESP32.pptx",
+          "topLevelArea": "[root]",
+          "extension": ".pptx",
+          "isKeyFile": false
+        },
+        {
+          "path": "dht11.csv",
+          "topLevelArea": "[root]",
+          "extension": ".csv",
+          "isKeyFile": false
+        },
+        {
+          "path": "ESP32_Three_Sensor_Live_Dashboards.zip",
+          "topLevelArea": "[root]",
+          "extension": ".zip",
+          "isKeyFile": false
+        },
+        {
+          "path": "ESP32_Three_Sensor_Live_Dashboards/DHT11_Live_Dashboard/DHT11_Live_Dashboard.ino",
+          "topLevelArea": "ESP32_Three_Sensor_Live_Dashboards",
+          "extension": ".ino",
+          "isKeyFile": false
+        },
+        {
+          "path": "ESP32_Three_Sensor_Live_Dashboards/README.txt",
+          "topLevelArea": "ESP32_Three_Sensor_Live_Dashboards",
+          "extension": ".txt",
+          "isKeyFile": false
+        },
+        {
+          "path": "ESP32_Three_Sensor_Live_Dashboards/Soil_Moisture_Live_Dashboard/Soil_Moisture_Live_Dashboard.ino",
+          "topLevelArea": "ESP32_Three_Sensor_Live_Dashboards",
+          "extension": ".ino",
+          "isKeyFile": false
+        },
+        {
+          "path": "ESP32_Three_Sensor_Live_Dashboards/Ultrasonic_Live_Dashboard/Ultrasonic_Live_Dashboard.ino",
+          "topLevelArea": "ESP32_Three_Sensor_Live_Dashboards",
+          "extension": ".ino",
+          "isKeyFile": false
+        },
+        {
+          "path": "IoT_ML_All_In_One.ipynb",
+          "topLevelArea": "[root]",
+          "extension": ".ipynb",
+          "isKeyFile": false
+        },
+        {
+          "path": "NodeMCU_DHT11_Live_Dashboard/NodeMCU_DHT11_Live_Dashboard.ino",
+          "topLevelArea": "NodeMCU_DHT11_Live_Dashboard",
+          "extension": ".ino",
+          "isKeyFile": false
+        },
+        {
+          "path": "NodeMCU_Soil_Moisture_Live_Dashboard/NodeMCU_Soil_Moisture_Live_Dashboard.ino",
+          "topLevelArea": "NodeMCU_Soil_Moisture_Live_Dashboard",
+          "extension": ".ino",
+          "isKeyFile": false
+        },
+        {
+          "path": "NodeMCU_Ultrasonic_Live_Dashboard/NodeMCU_Ultrasonic_Live_Dashboard.ino",
+          "topLevelArea": "NodeMCU_Ultrasonic_Live_Dashboard",
+          "extension": ".ino",
+          "isKeyFile": false
+        },
+        {
+          "path": "soil.csv",
+          "topLevelArea": "[root]",
+          "extension": ".csv",
+          "isKeyFile": false
+        },
+        {
+          "path": "Three_Day_IoT_ML_TinyML_Workshop_Handbook.docx",
+          "topLevelArea": "[root]",
+          "extension": ".docx",
+          "isKeyFile": false
+        },
+        {
+          "path": "ultrasonic.csv",
+          "topLevelArea": "[root]",
+          "extension": ".csv",
+          "isKeyFile": false
+        },
+        {
+          "path": "WhatsApp Image 2026-12-28 at 9.38.31 AM.jpeg",
+          "topLevelArea": "[root]",
+          "extension": ".jpeg",
+          "isKeyFile": false
+        }
+      ]
+    }
+  },
+  "package": {
+    "available": false,
+    "error": "package.json was not found."
+  },
+  "currentStack": {
+    "lastActivityAt": "",
+    "trackedChangeCount": 0,
+    "trackedFileSnapshotCount": 0,
+    "changeTypeCounts": {
+      "save": 0,
+      "create": 0,
+      "delete": 0,
+      "rename": 0
+    }
+  },
+  "trackedSnapshots": [],
+  "recentChanges": [],
+  "hotFiles": [],
+  "git": {
+    "available": false,
+    "branch": "",
+    "headSummary": "",
+    "statusSummary": "",
+    "changedFileCount": 0,
+    "statusLines": [],
+    "error": "fatal: not a git repository (or any of the parent directories): .git"
+  },
+  "github": {
+    "available": false,
+    "summary": "Could not determine the GitHub repository from origin remote: fatal: not a git repository (or any of the parent directories): .git"
+  },
+  "graphify": {
+    "reportAvailable": false,
+    "graphAvailable": false,
+    "reportPath": "",
+    "graphPath": "",
+    "highlights": ""
+  },
+  "projectPlanner": null,
+  "agentNotes": [
+    "For recent repo changes, check recentChanges, trackedSnapshots, hotFiles, and git.",
+    "For architecture questions, combine graphify highlights with the Graphify report.",
+    "For machine-readable repo context, prefer this workspace.json manifest before broad repo scans."
+  ]
+}
