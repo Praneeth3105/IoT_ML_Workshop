@@ -8,10 +8,10 @@
 #include <DHT.h>
 
 // Change these three values before uploading to physical hardware.
-const char* ssid = "OnePlus Nord CE 2 Lite 5G";
-const char* password = "AKTM@2231";
+const char* ssid = "";
+const char* password = "";
 // Wokwi settings: ssid = "Wokwi-GUEST"; password = "";
-const char* apiKey = "2IG4M6OD7AB2JTKL";
+const char* apiKey = "";
 
 #define DHT_PIN 4
 #define DHT_TYPE DHT11  // Use DHT22 here only for the Wokwi DHT22 part

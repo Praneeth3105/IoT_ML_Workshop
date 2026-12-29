@@ -5,9 +5,9 @@
 #include <DHT.h>
 
 // Change these three values before uploading to physical hardware.
-const char* ssid = "OnePlus Nord CE 2 Lite 5G";
-const char* password = "AKTM@2231";
-const char* apiKey = "2IG4M6OD7AB2JTKL";
+const char* ssid = "";
+const char* password = "";
+const char* apiKey = "";
 
 #define DHT_PIN 4  // NodeMCU D2 (GPIO4)
 #define DHT_TYPE DHT11
