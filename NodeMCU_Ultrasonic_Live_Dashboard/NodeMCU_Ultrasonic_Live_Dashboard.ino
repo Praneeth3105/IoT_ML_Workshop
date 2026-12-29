@@ -5,9 +5,9 @@
 
 
 // Change these three values before uploading to physical hardware.
-const char* ssid = "";
-const char* password = "";
-const char* apiKey = "";
+const char* ssid = "OnePlus Nord CE 2 Lite 5G";
+const char* password = "AKTM@2231";
+const char* apiKey = "4WRQFTZE2WZE8XIB";
 
 #define TRIG_PIN 5  // D1 (GPIO5)
 #define ECHO_PIN 4  // D2 (GPIO4), via 5V-to-3.3V voltage divider

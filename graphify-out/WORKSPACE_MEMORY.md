@@ -1,6 +1,6 @@
 # Workspace Memory
 This file is maintained automatically by Code Janitor so Claude, Codex, Bob, and any other AI agent can reuse repo context without rescanning everything from scratch.
-Generated: 2026-12-29T06:29:02.780Z
+Generated: 2026-12-29T16:35:12.761Z
 Workspace: IoT_ML_Workshop
 Workspace root: d:\IoT_ML_Workshop
 Refresh reason: startup
@@ -23,9 +23,9 @@ Structured manifest: workspace.json
 - Suggested starting points: none detected
 ## Current Workspace
 - Active file: No active file detected
-- Tracked files in snapshot: 15
-- Top-level areas: [root] (8), ESP32_Three_Sensor_Live_Dashboards (4), NodeMCU_DHT11_Live_Dashboard (1), NodeMCU_Soil_Moisture_Live_Dashboard (1), NodeMCU_Ultrasonic_Live_Dashboard (1)
-- Primary file types: .ino (6), .csv (3), .docx (1), .ipynb (1), .jpeg (1), .pptx (1), .txt (1), .zip (1)
+- Tracked files in snapshot: 18
+- Top-level areas: [root] (11), ESP32_Three_Sensor_Live_Dashboards (4), NodeMCU_DHT11_Live_Dashboard (1), NodeMCU_Soil_Moisture_Live_Dashboard (1), NodeMCU_Ultrasonic_Live_Dashboard (1)
+- Primary file types: .ino (6), .csv (3), .ipynb (2), .pptx (2), .docx (1), .jpeg (1), .json (1), .md (1)
 - Key files: none detected
 ## Package Snapshot
 - Package metadata unavailable: package.json was not found.
@@ -33,7 +33,7 @@ Structured manifest: workspace.json
 - Logged change events: 0
 - Change mix: none yet
 - Remembered file snapshots: 0
-- Working tree summary: fatal: not a git repository (or any of the parent directories): .git
+- Working tree summary: 2 modifieds, 1 deleted, 2 untrackeds
 ## Tracked Snapshots
 - No remembered file snapshots yet.
 
@@ -44,10 +44,25 @@ Structured manifest: workspace.json
 - No hotspots yet.
 
 ## Git Snapshot
-- fatal: not a git repository (or any of the parent directories): .git
+- Branch: main
+- HEAD: 2026-12-29 6fa51da first commit
+- Working tree summary: 2 modifieds, 1 deleted, 2 untrackeds
+- D ESP32_Three_Sensor_Live_Dashboards.zip
+- M NodeMCU_Soil_Moisture_Live_Dashboard/NodeMCU_Soil_Moisture_Live_Dashboard.ino
+- M NodeMCU_Ultrasonic_Live_Dashboard/NodeMCU_Ultrasonic_Live_Dashboard.ino
+- ?? IoT_ML_Visual_Predictions.ipynb
+- ?? "TinyML, Edge Impulse, Machine Learning & Deep Learning Hands-on Workshop.pptx"
 
 ## GitHub Snapshot
-GitHub context unavailable: Could not determine the GitHub repository from origin remote: fatal: not a git repository (or any of the parent directories): .git
+GitHub Repository: Praneeth3105/IoT_ML_Workshop
+Visibility: public | Default branch: main
+Stars: 0 | Forks: 0 | Open issues: 0
+
+Latest commit on main:
+- 57d54b5 by M.Durga Praneeth on 2026-12-29
+  Clear sensitive information from code Removed sensitive Wi-Fi credentials and API key.
+
+URL: https://github.com/Praneeth3105/IoT_ML_Workshop
 
 ## Graphify Snapshot
 Graphify report not found. Generate Graphify output if you want architecture-aware memory excerpts here.

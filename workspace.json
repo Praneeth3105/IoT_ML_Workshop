@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T06:29:02.780Z",
-  "generatedAtEpochMs": 1798525742780,
+  "generatedAt": "2026-12-29T16:35:12.761Z",
+  "generatedAtEpochMs": 1798562112761,
   "generator": {
     "name": "Code Janitor",
     "feature": "workspace-memory"
@@ -23,11 +23,11 @@
     },
     "suggestedStartingPoints": [],
     "stats": {
-      "totalFiles": 15,
+      "totalFiles": 18,
       "topLevelAreas": [
         {
           "name": "[root]",
-          "count": 8
+          "count": 11
         },
         {
           "name": "ESP32_Three_Sensor_Live_Dashboards",
@@ -56,11 +56,15 @@
           "count": 3
         },
         {
-          "name": ".docx",
-          "count": 1
+          "name": ".ipynb",
+          "count": 2
         },
         {
-          "name": ".ipynb",
+          "name": ".pptx",
+          "count": 2
+        },
+        {
+          "name": ".docx",
           "count": 1
         },
         {
@@ -68,15 +72,11 @@
           "count": 1
         },
         {
-          "name": ".pptx",
+          "name": ".json",
           "count": 1
         },
         {
-          "name": ".txt",
-          "count": 1
-        },
-        {
-          "name": ".zip",
+          "name": ".md",
           "count": 1
         }
       ],
@@ -92,12 +92,6 @@
           "path": "dht11.csv",
           "topLevelArea": "[root]",
           "extension": ".csv",
-          "isKeyFile": false
-        },
-        {
-          "path": "ESP32_Three_Sensor_Live_Dashboards.zip",
-          "topLevelArea": "[root]",
-          "extension": ".zip",
           "isKeyFile": false
         },
         {
@@ -126,6 +120,12 @@
         },
         {
           "path": "IoT_ML_All_In_One.ipynb",
+          "topLevelArea": "[root]",
+          "extension": ".ipynb",
+          "isKeyFile": false
+        },
+        {
+          "path": "IoT_ML_Visual_Predictions.ipynb",
           "topLevelArea": "[root]",
           "extension": ".ipynb",
           "isKeyFile": false
@@ -161,6 +161,12 @@
           "isKeyFile": false
         },
         {
+          "path": "TinyML, Edge Impulse, Machine Learning & Deep Learning Hands-on Workshop.pptx",
+          "topLevelArea": "[root]",
+          "extension": ".pptx",
+          "isKeyFile": false
+        },
+        {
           "path": "ultrasonic.csv",
           "topLevelArea": "[root]",
           "extension": ".csv",
@@ -170,6 +176,18 @@
           "path": "WhatsApp Image 2026-12-28 at 9.38.31 AM.jpeg",
           "topLevelArea": "[root]",
           "extension": ".jpeg",
+          "isKeyFile": false
+        },
+        {
+          "path": "workspace.json",
+          "topLevelArea": "[root]",
+          "extension": ".json",
+          "isKeyFile": false
+        },
+        {
+          "path": "workspacememory.md",
+          "topLevelArea": "[root]",
+          "extension": ".md",
           "isKeyFile": false
         }
       ]
@@ -194,17 +212,23 @@
   "recentChanges": [],
   "hotFiles": [],
   "git": {
-    "available": false,
-    "branch": "",
-    "headSummary": "",
-    "statusSummary": "",
-    "changedFileCount": 0,
-    "statusLines": [],
-    "error": "fatal: not a git repository (or any of the parent directories): .git"
+    "available": true,
+    "branch": "main",
+    "headSummary": "2026-12-29 6fa51da first commit",
+    "statusSummary": "2 modifieds, 1 deleted, 2 untrackeds",
+    "changedFileCount": 5,
+    "statusLines": [
+      "D ESP32_Three_Sensor_Live_Dashboards.zip",
+      "M NodeMCU_Soil_Moisture_Live_Dashboard/NodeMCU_Soil_Moisture_Live_Dashboard.ino",
+      "M NodeMCU_Ultrasonic_Live_Dashboard/NodeMCU_Ultrasonic_Live_Dashboard.ino",
+      "?? IoT_ML_Visual_Predictions.ipynb",
+      "?? \"TinyML, Edge Impulse, Machine Learning & Deep Learning Hands-on Workshop.pptx\""
+    ],
+    "error": ""
   },
   "github": {
-    "available": false,
-    "summary": "Could not determine the GitHub repository from origin remote: fatal: not a git repository (or any of the parent directories): .git"
+    "available": true,
+    "summary": "GitHub Repository: Praneeth3105/IoT_ML_Workshop\nVisibility: public | Default branch: main\nStars: 0 | Forks: 0 | Open issues: 0\n\nLatest commit on main:\n- 57d54b5 by M.Durga Praneeth on 2026-12-29\n  Clear sensitive information from code Removed sensitive Wi-Fi credentials and API key.\n\nURL: https://github.com/Praneeth3105/IoT_ML_Workshop"
   },
   "graphify": {
     "reportAvailable": false,
