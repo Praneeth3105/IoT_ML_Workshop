@@ -1,6 +1,6 @@
 # Workspace Memory
 This file is maintained automatically by Code Janitor so Claude, Codex, Bob, and any other AI agent can reuse repo context without rescanning everything from scratch.
-Generated: 2026-12-29T16:35:12.761Z
+Generated: 2026-12-30T05:00:30.397Z
 Workspace: IoT_ML_Workshop
 Workspace root: d:\IoT_ML_Workshop
 Refresh reason: startup
@@ -18,11 +18,11 @@ Structured manifest: workspace.json
 - Graphify graph: not available yet
 - Last activity: no tracked activity yet
 ## Workspace Focus
-- Active file in focus: No active file detected
+- Active file in focus: ESP32_Three_Sensor_Live_Dashboards/Ultrasonic_Live_Dashboard/Ultrasonic_Live_Dashboard.ino
 - Hottest files right now: none yet
-- Suggested starting points: none detected
+- Suggested starting points: ESP32_Three_Sensor_Live_Dashboards/Ultrasonic_Live_Dashboard/Ultrasonic_Live_Dashboard.ino
 ## Current Workspace
-- Active file: No active file detected
+- Active file: ESP32_Three_Sensor_Live_Dashboards/Ultrasonic_Live_Dashboard/Ultrasonic_Live_Dashboard.ino
 - Tracked files in snapshot: 18
 - Top-level areas: [root] (11), ESP32_Three_Sensor_Live_Dashboards (4), NodeMCU_DHT11_Live_Dashboard (1), NodeMCU_Soil_Moisture_Live_Dashboard (1), NodeMCU_Ultrasonic_Live_Dashboard (1)
 - Primary file types: .ino (6), .csv (3), .ipynb (2), .pptx (2), .docx (1), .jpeg (1), .json (1), .md (1)
@@ -33,7 +33,7 @@ Structured manifest: workspace.json
 - Logged change events: 0
 - Change mix: none yet
 - Remembered file snapshots: 0
-- Working tree summary: 2 modifieds, 1 deleted, 2 untrackeds
+- Working tree summary: clean
 ## Tracked Snapshots
 - No remembered file snapshots yet.
 
@@ -45,13 +45,9 @@ Structured manifest: workspace.json
 
 ## Git Snapshot
 - Branch: main
-- HEAD: 2026-12-29 6fa51da first commit
-- Working tree summary: 2 modifieds, 1 deleted, 2 untrackeds
-- D ESP32_Three_Sensor_Live_Dashboards.zip
-- M NodeMCU_Soil_Moisture_Live_Dashboard/NodeMCU_Soil_Moisture_Live_Dashboard.ino
-- M NodeMCU_Ultrasonic_Live_Dashboard/NodeMCU_Ultrasonic_Live_Dashboard.ino
-- ?? IoT_ML_Visual_Predictions.ipynb
-- ?? "TinyML, Edge Impulse, Machine Learning & Deep Learning Hands-on Workshop.pptx"
+- HEAD: 2026-12-30 3ef57be Merge remote and local changes
+- Working tree summary: clean
+- Working tree: clean
 
 ## GitHub Snapshot
 GitHub Repository: Praneeth3105/IoT_ML_Workshop
@@ -59,8 +55,8 @@ Visibility: public | Default branch: main
 Stars: 0 | Forks: 0 | Open issues: 0
 
 Latest commit on main:
-- 57d54b5 by M.Durga Praneeth on 2026-12-29
-  Clear sensitive information from code Removed sensitive Wi-Fi credentials and API key.
+- 3ef57be by Praneeth3105 on 2026-12-30
+  Merge remote and local changes
 
 URL: https://github.com/Praneeth3105/IoT_ML_Workshop
 

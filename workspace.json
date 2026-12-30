@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T16:35:12.761Z",
-  "generatedAtEpochMs": 1798562112761,
+  "generatedAt": "2026-12-30T05:00:30.397Z",
+  "generatedAtEpochMs": 1798606830397,
   "generator": {
     "name": "Code Janitor",
     "feature": "workspace-memory"
@@ -14,14 +14,16 @@
   "workspace": {
     "name": "IoT_ML_Workshop",
     "root": "d:\\IoT_ML_Workshop",
-    "activeFile": null,
+    "activeFile": "ESP32_Three_Sensor_Live_Dashboards/Ultrasonic_Live_Dashboard/Ultrasonic_Live_Dashboard.ino",
     "refreshReason": "startup",
     "outputFiles": {
       "markdown": "graphify-out/WORKSPACE_MEMORY.md",
       "markdownMirror": "workspacememory.md",
       "structuredManifest": "workspace.json"
     },
-    "suggestedStartingPoints": [],
+    "suggestedStartingPoints": [
+      "ESP32_Three_Sensor_Live_Dashboards/Ultrasonic_Live_Dashboard/Ultrasonic_Live_Dashboard.ino"
+    ],
     "stats": {
       "totalFiles": 18,
       "topLevelAreas": [
@@ -214,21 +216,15 @@
   "git": {
     "available": true,
     "branch": "main",
-    "headSummary": "2026-12-29 6fa51da first commit",
-    "statusSummary": "2 modifieds, 1 deleted, 2 untrackeds",
-    "changedFileCount": 5,
-    "statusLines": [
-      "D ESP32_Three_Sensor_Live_Dashboards.zip",
-      "M NodeMCU_Soil_Moisture_Live_Dashboard/NodeMCU_Soil_Moisture_Live_Dashboard.ino",
-      "M NodeMCU_Ultrasonic_Live_Dashboard/NodeMCU_Ultrasonic_Live_Dashboard.ino",
-      "?? IoT_ML_Visual_Predictions.ipynb",
-      "?? \"TinyML, Edge Impulse, Machine Learning & Deep Learning Hands-on Workshop.pptx\""
-    ],
+    "headSummary": "2026-12-30 3ef57be Merge remote and local changes",
+    "statusSummary": "",
+    "changedFileCount": 0,
+    "statusLines": [],
     "error": ""
   },
   "github": {
     "available": true,
-    "summary": "GitHub Repository: Praneeth3105/IoT_ML_Workshop\nVisibility: public | Default branch: main\nStars: 0 | Forks: 0 | Open issues: 0\n\nLatest commit on main:\n- 57d54b5 by M.Durga Praneeth on 2026-12-29\n  Clear sensitive information from code Removed sensitive Wi-Fi credentials and API key.\n\nURL: https://github.com/Praneeth3105/IoT_ML_Workshop"
+    "summary": "GitHub Repository: Praneeth3105/IoT_ML_Workshop\nVisibility: public | Default branch: main\nStars: 0 | Forks: 0 | Open issues: 0\n\nLatest commit on main:\n- 3ef57be by Praneeth3105 on 2026-12-30\n  Merge remote and local changes\n\nURL: https://github.com/Praneeth3105/IoT_ML_Workshop"
   },
   "graphify": {
     "reportAvailable": false,

@@ -1,0 +1,209 @@
+// NodeMCU ESP8266 + HC-SR04 + ThingSpeak. Single-file live dashboard.
+#include <ESP8266WiFi.h>
+#include <ESP8266HTTPClient.h>
+#include <ESP8266WebServer.h>
+
+
+// Change these three values before uploading to physical hardware.
+const char* ssid = "";
+const char* password = "";
+const char* apiKey = "";
+
+#define TRIG_PIN 5  // D1 (GPIO5)
+#define ECHO_PIN 4  // D2 (GPIO4), via 5V-to-3.3V voltage divider
+const float STOP_LIMIT = 20.0;
+#define BUZZER_PIN 14               // D5
+const bool PASSIVE_BUZZER = false;  // true for passive piezo
+bool buzzerOn = false;
+const unsigned long SENSOR_PERIOD = 2500;
+const unsigned long CLOUD_PERIOD = 20000;
+ESP8266WebServer server(80);
+float value1 = 0, value2 = 0;
+bool valid = false, wasConnected = false;
+unsigned long lastRead = 0, lastCloud = 0, lastReconnect = 0;
+long entryId = 0;
+String cloudStatus = "Waiting for WiFi";
+const char PAGE[] PROGMEM = R"WEBPAGE(
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ultrasonic Distance Monitor</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef3f8;color:#14283a;font-family:system-ui,Arial,sans-serif}main{max-width:980px;margin:auto;padding:26px 18px}header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:22px}h1{margin:3px 0;font-size:clamp(24px,4vw,36px);letter-spacing:-1px}p{margin:5px 0;color:#51677a}small{color:#64798a}.tag{padding:7px 12px;border-radius:100px;font-size:13px;font-weight:700;background:#e5eaf0;color:#526373}.tag.ok{background:#d8f4e6;color:#087749}.tag.bad{background:#fee4e2;color:#b42318}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.card{background:white;border:1px solid #dce5ee;border-radius:18px;padding:20px;box-shadow:0 6px 20px #14283a08}h2{font-size:15px;margin:0 0 10px;color:#4d6377}.value{font-size:clamp(30px,6vw,46px);font-weight:800;letter-spacing:-2px;font-variant-numeric:tabular-nums}.unit{font-size:17px;font-weight:600;letter-spacing:0;color:#607789}.meter{height:10px;border-radius:20px;background:#e8edf4;overflow:hidden;margin:16px 0 5px}.fill{height:100%;width:0;background:#159b83;transition:width .5s}.demo{margin-top:16px;padding:20px;display:grid;grid-template-columns:1.25fr 1fr;gap:20px;align-items:center}.scene{background:linear-gradient(145deg,#e4f5ff,#f1f8f5);height:240px;border-radius:15px;position:relative;overflow:hidden;display:grid;place-items:center}.status{font-size:30px;font-weight:800;color:#36566e}.status.good{color:#087749}.status.warn{color:#b45309}.status.bad{color:#b42318}.foot{display:flex;justify-content:space-between;align-items:center;margin-top:16px;gap:10px;flex-wrap:wrap;font-size:14px}.emoji{font-size:100px;filter:drop-shadow(0 8px 8px #0001);animation:bob 2.5s ease-in-out infinite}.sunburst{background:radial-gradient(circle,#ffdc8955,transparent 68%)}.pump{width:100%;height:100%;position:relative}.soil{position:absolute;bottom:0;left:0;right:0;height:34%;background:radial-gradient(ellipse at 10% 40%,#c79762 2px,transparent 3px) 0 0/20px 16px,#956341;transition:background .5s}.pump.on .soil{background-color:#68482f}.plant{position:absolute;font-size:64px;bottom:28%;right:23%}.motor{position:absolute;bottom:36%;left:13%;background:#2874ad;color:white;border-radius:12px;padding:16px;border:3px solid #19517a;font-weight:800;z-index:2}.pipe{position:absolute;left:31%;right:22%;height:55px;bottom:49%;border:11px solid #71879a;border-bottom:0;border-left:0;border-radius:0 18px 0 0}.drops{position:absolute;right:20%;bottom:34%;font-size:29px;opacity:0}.pump.on .drops{opacity:1;animation:water .8s linear infinite}.road{height:86px;background:#526272;position:absolute;bottom:36px;left:0;right:0;border-block:5px solid #95a5b3}.stripe{position:absolute;left:0;right:0;bottom:35px;border-top:4px dashed #f8d971}.moving .stripe{animation:road .7s linear infinite}.car{position:absolute;bottom:58px;left:10%;font-size:78px;z-index:2;transform:scaleX(-1)}.moving .car{animation:drive 1s ease-in-out infinite}.obstacle{position:absolute;right:12%;bottom:47px;font-size:65px;transition:right .5s}.stopped .obstacle{right:40%}.signal{position:absolute;top:16px;right:16px;width:27px;height:27px;border-radius:50%;background:#94a3b8;box-shadow:0 0 0 5px #ffffffa0}.moving .signal{background:#16a34a}.stopped .signal{background:#dc2626}.demo-note{font-size:13px;margin-top:12px;color:#64798a}@keyframes bob{50%{transform:translateY(-7px)}}@keyframes water{from{transform:translateY(-12px);opacity:.4}to{transform:translateY(13px);opacity:1}}@keyframes road{to{transform:translateX(-30px)}}@keyframes drive{50%{transform:scaleX(-1) translateY(-3px)}}@media(max-width:640px){.demo{grid-template-columns:1fr}.card{padding:16px}.scene{height:220px}.grid{gap:10px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head>
+<body><main><header><div><small>ESP8266 &middot; IoT sensor dashboard</small><h1>Ultrasonic Distance Monitor</h1><p>Live hardware readings &amp; ThingSpeak</p></div><span class="tag" id="connection">Connecting...</span></header>
+<section class="grid"><div class="card"><h2>Object distance</h2><div class="value"><span id="v1">--</span> <span class="unit">cm</span></div><div class="meter"><div class="fill" id="meter"></div></div></div><div class="card"><h2>Echo duration</h2><div class="value"><span id="v2">--</span> <span class="unit">µs</span></div></div></section>
+<section class="card demo"><div class="scene" id="road"><div class="signal"></div><div class="road"><div class="stripe"></div></div><div class="car">🚗</div><div class="obstacle">🚧</div></div><div><h2>Virtual demonstration</h2><div class="status" id="condition">Waiting for sensor</div><p id="explanation">Live readings will appear here.</p><p class="demo-note">Demo: 20 cm or less → car STOP. Above 20 cm → car MOVING. No physical motor.</p></div></section>
+<div class="card foot"><div><small>Physical buzzer</small><br><strong id="buzzer">--</strong></div><div><small>ThingSpeak cloud</small><br><strong id="cloud">Waiting...</strong></div><div><small>Last live update</small><br><strong id="updated">--</strong></div><div><small>Device IP</small><br><strong id="ip">--</strong></div></div>
+</main><script>
+const el=id=>document.getElementById(id);
+function label(id,value){el(id).textContent=value;}
+function status(msg,tone,detail){label('condition',msg);el('condition').className='status '+tone;label('explanation',detail);}
+function meter(id,v){el(id).style.width=Math.max(0,Math.min(100,v))+'%';}
+function reset(){label('v1','--');label('v2','--');meter('meter',0);el('road').className='scene';}
+function render(d){
+if(!d.valid){reset();status('Sensor unavailable','bad','Check sensor wiring or measurement range.');return;}
+label('v1',d.value1.toFixed(1));label('v2',d.value2.toFixed(0));meter('meter',d.value1/4);
+const stop=d.value1<=d.low;el('road').className='scene '+(stop?'stopped':'moving');
+status(stop?'CAR STOPPED':'CAR MOVING',stop?'bad':'good',stop?'Obstacle detected within the stopping distance.':'Object is outside the demo stopping distance.');
+}
+let polling=false;
+async function refresh(){
+ if(polling)return;polling=true;
+ const ctl=new AbortController();const timeout=setTimeout(()=>ctl.abort(),8000);
+ try{
+ const r=await fetch('/api/live',{cache:'no-store',signal:ctl.signal});
+ if(!r.ok)throw Error('HTTP '+r.status);
+ const d=await r.json();
+ el('connection').className='tag ok';label('connection','Device online');
+ label('ip',d.ip);label('cloud',d.cloud+(d.entry>0?' • Entry '+d.entry:''));
+ label('updated',new Date().toLocaleTimeString());
+ label('buzzer',d.buzzer?'ON':'OFF');
+ el('buzzer').style.color=d.buzzer?'#b42318':'#087749';
+ render(d);
+ }catch(e){label('buzzer','Unknown');el('connection').className='tag bad';label('connection','Device offline');label('cloud','Status unavailable');label('updated','No live update');reset();status('Connection lost','bad','Waiting for ESP8266 to reconnect.');}
+ finally{clearTimeout(timeout);polling=false;}
+}
+refresh();setInterval(refresh,1500);
+</script></body></html>
+)WEBPAGE";
+
+void updateBuzzer() {
+  bool alarm = valid && (value1 <= STOP_LIMIT);
+  if (alarm == buzzerOn) return;
+  buzzerOn = alarm;
+  if (PASSIVE_BUZZER) {
+    if (alarm) tone(BUZZER_PIN, 2000);
+    else {
+      noTone(BUZZER_PIN);
+      digitalWrite(BUZZER_PIN, LOW);
+    }
+  } else digitalWrite(BUZZER_PIN, alarm ? HIGH : LOW);
+  Serial.println(alarm ? "Buzzer ON" : "Buzzer OFF");
+}
+
+void readSensor() {
+  digitalWrite(TRIG_PIN, LOW);
+  delayMicroseconds(2);
+  digitalWrite(TRIG_PIN, HIGH);
+  delayMicroseconds(10);
+  digitalWrite(TRIG_PIN, LOW);
+  unsigned long us = pulseIn(ECHO_PIN, HIGH, 30000);
+  float cm = us * 0.0343f / 2.0f;
+  valid = us > 0 && cm >= 2.0f && cm <= 400.0f;
+  if (valid) {
+    value1 = cm;
+    value2 = us;
+    Serial.printf("Distance: %.1f cm\n", value1);
+  }
+  if (!valid) Serial.println("Invalid or unavailable sensor reading.");
+}
+
+// ESP8266 uses a synchronous HTTP request, without ESP32 FreeRTOS.
+void sendToThingSpeak() {
+  if (WiFi.status() != WL_CONNECTED || !valid) return;
+  if (strcmp(apiKey, "YOUR_WRITE_API_KEY") == 0 || strlen(apiKey) == 0) {
+    cloudStatus = "Configure Write API key";
+    return;
+  }
+
+  WiFiClient client;
+  HTTPClient http;
+  String url = "http://api.thingspeak.com/update?api_key=";
+  url += apiKey;
+  url += "&field1=" + String(value1, 2);
+
+  cloudStatus = "Uploading...";
+  http.setTimeout(3000);
+  if (!http.begin(client, url)) {
+    cloudStatus = "Upload failed";
+    Serial.println("ThingSpeak connection initialization failed");
+    return;
+  }
+  int code = http.GET();
+  long newEntry = 0;
+  if (code == HTTP_CODE_OK) {
+    String body = http.getString();
+    body.trim();
+    newEntry = body.toInt();
+  }
+  http.end();
+
+  if (newEntry > 0) {
+    entryId = newEntry;
+    cloudStatus = "Data saved";
+    Serial.printf("ThingSpeak saved! Entry ID: %ld\n", entryId);
+  } else {
+    cloudStatus = "Upload failed";
+    Serial.printf("ThingSpeak failed: HTTP %d, entry %ld\n", code, newEntry);
+  }
+  yield();
+}
+void serveLive() {
+  String json = "{\"valid\":";
+  json += valid ? "true" : "false";
+  json += ",\"buzzer\":";
+  json += buzzerOn ? "true" : "false";
+  json += ",\"value1\":";
+  json += valid ? String(value1, 2) : String("null");
+  json += ",\"value2\":";
+  json += valid ? String(value2, 2) : String("null");
+  json += ",\"low\":" + String(STOP_LIMIT, 1);
+  json += ",\"high\":" + String(STOP_LIMIT, 1);
+  json += ",\"cloud\":\"" + cloudStatus + "\",\"entry\":" + String(entryId);
+  json += ",\"ip\":\"" + WiFi.localIP().toString() + "\"}";
+  server.sendHeader("Cache-Control", "no-store");
+  server.send(200, "application/json", json);
+}
+void setup() {
+  Serial.begin(115200);
+  digitalWrite(BUZZER_PIN, LOW);
+  pinMode(BUZZER_PIN, OUTPUT);
+  pinMode(TRIG_PIN, OUTPUT);
+  pinMode(ECHO_PIN, INPUT);
+  digitalWrite(TRIG_PIN, LOW);
+  WiFi.mode(WIFI_STA);
+  WiFi.setAutoReconnect(true);
+  WiFi.begin(ssid, password);
+  lastReconnect = millis();
+  Serial.println("Connecting to WiFi...");
+  server.on("/", HTTP_GET, []() {
+    server.send_P(200, "text/html; charset=utf-8", PAGE);
+  });
+  server.on("/api/live", HTTP_GET, serveLive);
+  server.begin();
+  // First measurement after sensor startup interval.
+  lastRead = millis();
+}
+void loop() {
+  server.handleClient();
+  const unsigned long now = millis();
+  const bool connected = WiFi.status() == WL_CONNECTED;
+  if (connected && !wasConnected) {
+    Serial.print("Dashboard: http://");
+    Serial.println(WiFi.localIP());
+    cloudStatus = "Waiting for first upload";
+  } else if (!connected && wasConnected) {
+    Serial.println("WiFi disconnected");
+    cloudStatus = "WiFi disconnected";
+  }
+  wasConnected = connected;
+  if (!connected && now - lastReconnect >= 15000) {
+    lastReconnect = now;
+    WiFi.reconnect();
+  }
+  if (now - lastRead >= SENSOR_PERIOD) {
+    lastRead = now;
+    readSensor();
+    updateBuzzer();
+  }
+  if (connected && now - lastCloud >= CLOUD_PERIOD) {
+    lastCloud = now;
+    if (valid) {
+      sendToThingSpeak();
+    } else {
+      cloudStatus = "Waiting for valid sensor";
+    }
+  }
+  delay(2);
+}
