@@ -6,9 +6,9 @@
 #include <ESP8266WebServer.h>
 
 // Change these three values before uploading to physical hardware.
-const char* ssid = "OnePlus Nord CE 2 Lite 5G";
-const char* password = "AKTM@2231";
-const char* apiKey = "8SAG9YGLWU7QJ8KX";
+const char* ssid = "";
+const char* password = "";
+const char* apiKey = "";
 
 #define SOIL_PIN A0
 // Replace these with measured dry and fully wetted soil ADC readings.
