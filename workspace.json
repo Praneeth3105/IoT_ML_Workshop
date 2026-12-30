@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T05:00:30.397Z",
-  "generatedAtEpochMs": 1798606830397,
+  "generatedAt": "2026-12-30T05:33:57.265Z",
+  "generatedAtEpochMs": 1798608837265,
   "generator": {
     "name": "Code Janitor",
     "feature": "workspace-memory"
@@ -14,7 +14,7 @@
   "workspace": {
     "name": "IoT_ML_Workshop",
     "root": "d:\\IoT_ML_Workshop",
-    "activeFile": "ESP32_Three_Sensor_Live_Dashboards/Ultrasonic_Live_Dashboard/Ultrasonic_Live_Dashboard.ino",
+    "activeFile": null,
     "refreshReason": "startup",
     "outputFiles": {
       "markdown": "graphify-out/WORKSPACE_MEMORY.md",
@@ -22,36 +22,36 @@
       "structuredManifest": "workspace.json"
     },
     "suggestedStartingPoints": [
-      "ESP32_Three_Sensor_Live_Dashboards/Ultrasonic_Live_Dashboard/Ultrasonic_Live_Dashboard.ino"
+      "Banner.jpeg"
     ],
     "stats": {
-      "totalFiles": 18,
+      "totalFiles": 21,
       "topLevelAreas": [
         {
           "name": "[root]",
-          "count": 11
+          "count": 6
+        },
+        {
+          "name": "ML & Tiny ML",
+          "count": 5
         },
         {
           "name": "ESP32_Three_Sensor_Live_Dashboards",
           "count": 4
         },
         {
-          "name": "NodeMCU_DHT11_Live_Dashboard",
-          "count": 1
+          "name": "Node MCU Codes",
+          "count": 3
         },
         {
-          "name": "NodeMCU_Soil_Moisture_Live_Dashboard",
-          "count": 1
-        },
-        {
-          "name": "NodeMCU_Ultrasonic_Live_Dashboard",
-          "count": 1
+          "name": "With Buzzer",
+          "count": 3
         }
       ],
       "primaryFileTypes": [
         {
           "name": ".ino",
-          "count": 6
+          "count": 9
         },
         {
           "name": ".csv",
@@ -85,15 +85,15 @@
       "keyFiles": [],
       "fileInventory": [
         {
-          "path": "Day 1 – Internet of Things_ Fundamentals and Hands-on ESP32.pptx",
+          "path": "Banner.jpeg",
           "topLevelArea": "[root]",
-          "extension": ".pptx",
+          "extension": ".jpeg",
           "isKeyFile": false
         },
         {
-          "path": "dht11.csv",
+          "path": "Day 1 – Internet of Things_ Fundamentals and Hands-on ESP32.pptx",
           "topLevelArea": "[root]",
-          "extension": ".csv",
+          "extension": ".pptx",
           "isKeyFile": false
         },
         {
@@ -121,39 +121,51 @@
           "isKeyFile": false
         },
         {
-          "path": "IoT_ML_All_In_One.ipynb",
-          "topLevelArea": "[root]",
-          "extension": ".ipynb",
-          "isKeyFile": false
-        },
-        {
-          "path": "IoT_ML_Visual_Predictions.ipynb",
-          "topLevelArea": "[root]",
-          "extension": ".ipynb",
-          "isKeyFile": false
-        },
-        {
-          "path": "NodeMCU_DHT11_Live_Dashboard/NodeMCU_DHT11_Live_Dashboard.ino",
-          "topLevelArea": "NodeMCU_DHT11_Live_Dashboard",
-          "extension": ".ino",
-          "isKeyFile": false
-        },
-        {
-          "path": "NodeMCU_Soil_Moisture_Live_Dashboard/NodeMCU_Soil_Moisture_Live_Dashboard.ino",
-          "topLevelArea": "NodeMCU_Soil_Moisture_Live_Dashboard",
-          "extension": ".ino",
-          "isKeyFile": false
-        },
-        {
-          "path": "NodeMCU_Ultrasonic_Live_Dashboard/NodeMCU_Ultrasonic_Live_Dashboard.ino",
-          "topLevelArea": "NodeMCU_Ultrasonic_Live_Dashboard",
-          "extension": ".ino",
-          "isKeyFile": false
-        },
-        {
-          "path": "soil.csv",
-          "topLevelArea": "[root]",
+          "path": "ML & Tiny ML/Datasets/dht11.csv",
+          "topLevelArea": "ML & Tiny ML",
           "extension": ".csv",
+          "isKeyFile": false
+        },
+        {
+          "path": "ML & Tiny ML/Datasets/soil.csv",
+          "topLevelArea": "ML & Tiny ML",
+          "extension": ".csv",
+          "isKeyFile": false
+        },
+        {
+          "path": "ML & Tiny ML/Datasets/ultrasonic.csv",
+          "topLevelArea": "ML & Tiny ML",
+          "extension": ".csv",
+          "isKeyFile": false
+        },
+        {
+          "path": "ML & Tiny ML/IoT_ML_All_In_One.ipynb",
+          "topLevelArea": "ML & Tiny ML",
+          "extension": ".ipynb",
+          "isKeyFile": false
+        },
+        {
+          "path": "ML & Tiny ML/IoT_ML_Visual_Predictions.ipynb",
+          "topLevelArea": "ML & Tiny ML",
+          "extension": ".ipynb",
+          "isKeyFile": false
+        },
+        {
+          "path": "Node MCU Codes/NodeMCU_DHT11_Live_Dashboard/NodeMCU_DHT11_Live_Dashboard.ino",
+          "topLevelArea": "Node MCU Codes",
+          "extension": ".ino",
+          "isKeyFile": false
+        },
+        {
+          "path": "Node MCU Codes/NodeMCU_Soil_Moisture_Live_Dashboard/NodeMCU_Soil_Moisture_Live_Dashboard.ino",
+          "topLevelArea": "Node MCU Codes",
+          "extension": ".ino",
+          "isKeyFile": false
+        },
+        {
+          "path": "Node MCU Codes/NodeMCU_Ultrasonic_Live_Dashboard/NodeMCU_Ultrasonic_Live_Dashboard.ino",
+          "topLevelArea": "Node MCU Codes",
+          "extension": ".ino",
           "isKeyFile": false
         },
         {
@@ -169,15 +181,21 @@
           "isKeyFile": false
         },
         {
-          "path": "ultrasonic.csv",
-          "topLevelArea": "[root]",
-          "extension": ".csv",
+          "path": "With Buzzer/DHT11_Buzzer/DHT11_Buzzer.ino",
+          "topLevelArea": "With Buzzer",
+          "extension": ".ino",
           "isKeyFile": false
         },
         {
-          "path": "WhatsApp Image 2026-12-28 at 9.38.31 AM.jpeg",
-          "topLevelArea": "[root]",
-          "extension": ".jpeg",
+          "path": "With Buzzer/Soil_Moisture_Buzzer/Soil_Moisture_Buzzer.ino",
+          "topLevelArea": "With Buzzer",
+          "extension": ".ino",
+          "isKeyFile": false
+        },
+        {
+          "path": "With Buzzer/Ultrasonic_Buzzer/Ultrasonic_Buzzer.ino",
+          "topLevelArea": "With Buzzer",
+          "extension": ".ino",
           "isKeyFile": false
         },
         {
@@ -200,31 +218,73 @@
     "error": "package.json was not found."
   },
   "currentStack": {
-    "lastActivityAt": "",
-    "trackedChangeCount": 0,
-    "trackedFileSnapshotCount": 0,
+    "lastActivityAt": "2026-12-30T05:28:55.548Z",
+    "trackedChangeCount": 1,
+    "trackedFileSnapshotCount": 1,
     "changeTypeCounts": {
       "save": 0,
       "create": 0,
       "delete": 0,
-      "rename": 0
+      "rename": 1
     }
   },
-  "trackedSnapshots": [],
-  "recentChanges": [],
-  "hotFiles": [],
+  "trackedSnapshots": [
+    {
+      "filePath": "Banner.jpeg",
+      "updatedAt": 1798430923197.1855,
+      "lineCount": 0,
+      "charCount": 0,
+      "hash": "",
+      "preview": "Binary or large file; content preview omitted."
+    }
+  ],
+  "recentChanges": [
+    {
+      "type": "rename",
+      "path": "WhatsApp Image 2026-12-28 at 9.38.31 AM.jpeg",
+      "toPath": "Banner.jpeg",
+      "summary": "Renamed file.",
+      "recordedAt": "2026-12-30T05:28:55.548Z",
+      "recordedAtEpochMs": 1798608535548,
+      "before": null,
+      "after": {
+        "kind": "file",
+        "extension": ".jpeg",
+        "sizeBytes": 185779,
+        "preview": "Binary or large file; content preview omitted.",
+        "updatedAt": 1798430923197.1855
+      },
+      "diff": null
+    }
+  ],
+  "hotFiles": [
+    {
+      "filePath": "Banner.jpeg",
+      "count": 1
+    }
+  ],
   "git": {
     "available": true,
     "branch": "main",
-    "headSummary": "2026-12-30 3ef57be Merge remote and local changes",
-    "statusSummary": "",
-    "changedFileCount": 0,
-    "statusLines": [],
+    "headSummary": "2026-12-30 8d3ed30 Banner",
+    "statusSummary": "3 modifieds, 5 deleteds, 1 untracked",
+    "changedFileCount": 9,
+    "statusLines": [
+      "D IoT_ML_All_In_One.ipynb",
+      "D IoT_ML_Visual_Predictions.ipynb",
+      "D dht11.csv",
+      "M graphify-out/WORKSPACE_MEMORY.md",
+      "D soil.csv",
+      "D ultrasonic.csv",
+      "M workspace.json",
+      "M workspacememory.md",
+      "?? \"ML & Tiny ML/\""
+    ],
     "error": ""
   },
   "github": {
     "available": true,
-    "summary": "GitHub Repository: Praneeth3105/IoT_ML_Workshop\nVisibility: public | Default branch: main\nStars: 0 | Forks: 0 | Open issues: 0\n\nLatest commit on main:\n- 3ef57be by Praneeth3105 on 2026-12-30\n  Merge remote and local changes\n\nURL: https://github.com/Praneeth3105/IoT_ML_Workshop"
+    "summary": "GitHub Repository: Praneeth3105/IoT_ML_Workshop\nVisibility: public | Default branch: main\nStars: 0 | Forks: 0 | Open issues: 0\n\nLatest commit on main:\n- 8d3ed30 by Praneeth3105 on 2026-12-30\n  Banner\n\nURL: https://github.com/Praneeth3105/IoT_ML_Workshop"
   },
   "graphify": {
     "reportAvailable": false,
