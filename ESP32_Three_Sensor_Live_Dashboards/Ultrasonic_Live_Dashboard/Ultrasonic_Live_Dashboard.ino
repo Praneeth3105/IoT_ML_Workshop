@@ -8,10 +8,10 @@
 
 
 // Change these three values before uploading to physical hardware.
-const char* ssid = "OnePlus Nord CE 2 Lite 5G";
-const char* password = "AKTM@2231";
+const char* ssid = "";
+const char* password = "";
 // Wokwi settings: ssid = "Wokwi-GUEST"; password = "";
-const char* apiKey = "4WRQFTZE2WZE8XIB";
+const char* apiKey = "";
 
 #define TRIG_PIN 5
 #define ECHO_PIN 18
