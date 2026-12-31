@@ -1,9 +1,9 @@
 # Workspace Memory
 This file is maintained automatically by Code Janitor so Claude, Codex, Bob, and any other AI agent can reuse repo context without rescanning everything from scratch.
-Generated: 2026-12-31T15:53:07.834Z
+Generated: 2026-12-31T15:55:35.829Z
 Workspace: IoT_ML_Workshop
 Workspace root: d:\IoT_ML_Workshop
-Refresh reason: startup
+Refresh reason: tracked-change
 Output path: graphify-out/WORKSPACE_MEMORY.md
 Shared mirror: workspacememory.md
 Structured manifest: workspace.json
@@ -16,30 +16,33 @@ Structured manifest: workspace.json
 - Audience: any AI agent working in this repository can treat this file as the current handoff ledger.
 - Graphify report: not available yet
 - Graphify graph: not available yet
-- Last activity: 2026-12-30T05:28:55.548Z
+- Last activity: 2026-12-31T15:55:33.851Z
 ## Workspace Focus
 - Active file in focus: No active file detected
-- Hottest files right now: Banner.jpeg (1)
-- Suggested starting points: Banner.jpeg
+- Hottest files right now: Banner.jpeg (1), Sensor Codes With Buzzer With ESP8266 (1)
+- Suggested starting points: Banner.jpeg, Sensor Codes With Buzzer With ESP8266
 ## Current Workspace
 - Active file: No active file detected
 - Tracked files in snapshot: 21
-- Top-level areas: [root] (6), ML & Tiny ML (5), Sensors Code With ESP32 (4), Node MCU Codes (3), With Buzzer (3)
+- Top-level areas: [root] (6), ML & Tiny ML (5), Sensors Code With ESP32 (4), Sensor Codes With Buzzer With ESP8266 (3), Sensors Code With ESP8266 (or) Node MCU (3)
 - Primary file types: .ino (9), .csv (3), .ipynb (2), .pptx (2), .docx (1), .jpeg (1), .json (1), .md (1)
 - Key files: none detected
 ## Package Snapshot
 - Package metadata unavailable: package.json was not found.
 ## Current Stack
-- Logged change events: 1
-- Change mix: rename (1)
+- Logged change events: 2
+- Change mix: rename (2)
 - Remembered file snapshots: 1
-- Working tree summary: 1 modified, 4 deleteds, 1 untracked
+- Working tree summary: 3 deleteds, 1 untracked
 ## Tracked Snapshots
 - Banner.jpeg | 0 lines | 0 chars | hash unknown
   Last snapshot: 2026-12-28T04:08:43.197Z
   Preview: "Binary or large file; content preview omitted."
 
 ## Recent Changes
+### 2026-12-31T15:55:33.851Z | renamed | With Buzzer -> Sensor Codes With Buzzer With ESP8266
+- Summary: Renamed file.
+
 ### 2026-12-30T05:28:55.548Z | renamed | WhatsApp Image 2026-12-28 at 9.38.31 AM.jpeg -> Banner.jpeg
 - Summary: Renamed file.
 - After: .jpeg | 185,779 bytes | Binary or large file; content preview omitted.
@@ -47,17 +50,16 @@ Structured manifest: workspace.json
 
 ## Hot Files
 - Banner.jpeg (1 tracked changes)
+- Sensor Codes With Buzzer With ESP8266 (1 tracked changes)
 
 ## Git Snapshot
 - Branch: main
-- HEAD: 2026-12-30 86e7d13 Name Change
-- Working tree summary: 1 modified, 4 deleteds, 1 untracked
-- D ESP32_Three_Sensor_Live_Dashboards/DHT11_Live_Dashboard/DHT11_Live_Dashboard.ino
-- D ESP32_Three_Sensor_Live_Dashboards/README.txt
-- D ESP32_Three_Sensor_Live_Dashboards/Soil_Moisture_Live_Dashboard/Soil_Moisture_Live_Dashboard.ino
-- D ESP32_Three_Sensor_Live_Dashboards/Ultrasonic_Live_Dashboard/Ultrasonic_Live_Dashboard.ino
-- M "With Buzzer/Ultrasonic_Buzzer/Ultrasonic_Buzzer.ino"
-- ?? "Sensors Code With ESP32/"
+- HEAD: 2026-12-31 6847517 Folder
+- Working tree summary: 3 deleteds, 1 untracked
+- D "With Buzzer/DHT11_Buzzer/DHT11_Buzzer.ino"
+- D "With Buzzer/Soil_Moisture_Buzzer/Soil_Moisture_Buzzer.ino"
+- D "With Buzzer/Ultrasonic_Buzzer/Ultrasonic_Buzzer.ino"
+- ?? "Sensor Codes With Buzzer With ESP8266/"
 
 ## GitHub Snapshot
 GitHub Repository: Praneeth3105/IoT_ML_Workshop

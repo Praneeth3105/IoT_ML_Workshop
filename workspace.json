@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T15:53:07.834Z",
-  "generatedAtEpochMs": 1798732387834,
+  "generatedAt": "2026-12-31T15:55:35.829Z",
+  "generatedAtEpochMs": 1798732535829,
   "generator": {
     "name": "Code Janitor",
     "feature": "workspace-memory"
@@ -15,14 +15,15 @@
     "name": "IoT_ML_Workshop",
     "root": "d:\\IoT_ML_Workshop",
     "activeFile": null,
-    "refreshReason": "startup",
+    "refreshReason": "tracked-change",
     "outputFiles": {
       "markdown": "graphify-out/WORKSPACE_MEMORY.md",
       "markdownMirror": "workspacememory.md",
       "structuredManifest": "workspace.json"
     },
     "suggestedStartingPoints": [
-      "Banner.jpeg"
+      "Banner.jpeg",
+      "Sensor Codes With Buzzer With ESP8266"
     ],
     "stats": {
       "totalFiles": 21,
@@ -40,11 +41,11 @@
           "count": 4
         },
         {
-          "name": "Node MCU Codes",
+          "name": "Sensor Codes With Buzzer With ESP8266",
           "count": 3
         },
         {
-          "name": "With Buzzer",
+          "name": "Sensors Code With ESP8266 (or) Node MCU",
           "count": 3
         }
       ],
@@ -127,20 +128,20 @@
           "isKeyFile": false
         },
         {
-          "path": "Node MCU Codes/NodeMCU_DHT11_Live_Dashboard/NodeMCU_DHT11_Live_Dashboard.ino",
-          "topLevelArea": "Node MCU Codes",
+          "path": "Sensor Codes With Buzzer With ESP8266/DHT11_Buzzer/DHT11_Buzzer.ino",
+          "topLevelArea": "Sensor Codes With Buzzer With ESP8266",
           "extension": ".ino",
           "isKeyFile": false
         },
         {
-          "path": "Node MCU Codes/NodeMCU_Soil_Moisture_Live_Dashboard/NodeMCU_Soil_Moisture_Live_Dashboard.ino",
-          "topLevelArea": "Node MCU Codes",
+          "path": "Sensor Codes With Buzzer With ESP8266/Soil_Moisture_Buzzer/Soil_Moisture_Buzzer.ino",
+          "topLevelArea": "Sensor Codes With Buzzer With ESP8266",
           "extension": ".ino",
           "isKeyFile": false
         },
         {
-          "path": "Node MCU Codes/NodeMCU_Ultrasonic_Live_Dashboard/NodeMCU_Ultrasonic_Live_Dashboard.ino",
-          "topLevelArea": "Node MCU Codes",
+          "path": "Sensor Codes With Buzzer With ESP8266/Ultrasonic_Buzzer/Ultrasonic_Buzzer.ino",
+          "topLevelArea": "Sensor Codes With Buzzer With ESP8266",
           "extension": ".ino",
           "isKeyFile": false
         },
@@ -169,6 +170,24 @@
           "isKeyFile": false
         },
         {
+          "path": "Sensors Code With ESP8266 (or) Node MCU/NodeMCU_DHT11_Live_Dashboard/NodeMCU_DHT11_Live_Dashboard.ino",
+          "topLevelArea": "Sensors Code With ESP8266 (or) Node MCU",
+          "extension": ".ino",
+          "isKeyFile": false
+        },
+        {
+          "path": "Sensors Code With ESP8266 (or) Node MCU/NodeMCU_Soil_Moisture_Live_Dashboard/NodeMCU_Soil_Moisture_Live_Dashboard.ino",
+          "topLevelArea": "Sensors Code With ESP8266 (or) Node MCU",
+          "extension": ".ino",
+          "isKeyFile": false
+        },
+        {
+          "path": "Sensors Code With ESP8266 (or) Node MCU/NodeMCU_Ultrasonic_Live_Dashboard/NodeMCU_Ultrasonic_Live_Dashboard.ino",
+          "topLevelArea": "Sensors Code With ESP8266 (or) Node MCU",
+          "extension": ".ino",
+          "isKeyFile": false
+        },
+        {
           "path": "Three_Day_IoT_ML_TinyML_Workshop_Handbook.docx",
           "topLevelArea": "[root]",
           "extension": ".docx",
@@ -178,24 +197,6 @@
           "path": "TinyML, Edge Impulse, Machine Learning & Deep Learning Hands-on Workshop.pptx",
           "topLevelArea": "[root]",
           "extension": ".pptx",
-          "isKeyFile": false
-        },
-        {
-          "path": "With Buzzer/DHT11_Buzzer/DHT11_Buzzer.ino",
-          "topLevelArea": "With Buzzer",
-          "extension": ".ino",
-          "isKeyFile": false
-        },
-        {
-          "path": "With Buzzer/Soil_Moisture_Buzzer/Soil_Moisture_Buzzer.ino",
-          "topLevelArea": "With Buzzer",
-          "extension": ".ino",
-          "isKeyFile": false
-        },
-        {
-          "path": "With Buzzer/Ultrasonic_Buzzer/Ultrasonic_Buzzer.ino",
-          "topLevelArea": "With Buzzer",
-          "extension": ".ino",
           "isKeyFile": false
         },
         {
@@ -218,14 +219,14 @@
     "error": "package.json was not found."
   },
   "currentStack": {
-    "lastActivityAt": "2026-12-30T05:28:55.548Z",
-    "trackedChangeCount": 1,
+    "lastActivityAt": "2026-12-31T15:55:33.851Z",
+    "trackedChangeCount": 2,
     "trackedFileSnapshotCount": 1,
     "changeTypeCounts": {
       "save": 0,
       "create": 0,
       "delete": 0,
-      "rename": 1
+      "rename": 2
     }
   },
   "trackedSnapshots": [
@@ -239,6 +240,17 @@
     }
   ],
   "recentChanges": [
+    {
+      "type": "rename",
+      "path": "With Buzzer",
+      "toPath": "Sensor Codes With Buzzer With ESP8266",
+      "summary": "Renamed file.",
+      "recordedAt": "2026-12-31T15:55:33.851Z",
+      "recordedAtEpochMs": 1798732533851,
+      "before": null,
+      "after": null,
+      "diff": null
+    },
     {
       "type": "rename",
       "path": "WhatsApp Image 2026-12-28 at 9.38.31 AM.jpeg",
@@ -261,21 +273,23 @@
     {
       "filePath": "Banner.jpeg",
       "count": 1
+    },
+    {
+      "filePath": "Sensor Codes With Buzzer With ESP8266",
+      "count": 1
     }
   ],
   "git": {
     "available": true,
     "branch": "main",
-    "headSummary": "2026-12-30 86e7d13 Name Change",
-    "statusSummary": "1 modified, 4 deleteds, 1 untracked",
-    "changedFileCount": 6,
+    "headSummary": "2026-12-31 6847517 Folder",
+    "statusSummary": "3 deleteds, 1 untracked",
+    "changedFileCount": 4,
     "statusLines": [
-      "D ESP32_Three_Sensor_Live_Dashboards/DHT11_Live_Dashboard/DHT11_Live_Dashboard.ino",
-      "D ESP32_Three_Sensor_Live_Dashboards/README.txt",
-      "D ESP32_Three_Sensor_Live_Dashboards/Soil_Moisture_Live_Dashboard/Soil_Moisture_Live_Dashboard.ino",
-      "D ESP32_Three_Sensor_Live_Dashboards/Ultrasonic_Live_Dashboard/Ultrasonic_Live_Dashboard.ino",
-      "M \"With Buzzer/Ultrasonic_Buzzer/Ultrasonic_Buzzer.ino\"",
-      "?? \"Sensors Code With ESP32/\""
+      "D \"With Buzzer/DHT11_Buzzer/DHT11_Buzzer.ino\"",
+      "D \"With Buzzer/Soil_Moisture_Buzzer/Soil_Moisture_Buzzer.ino\"",
+      "D \"With Buzzer/Ultrasonic_Buzzer/Ultrasonic_Buzzer.ino\"",
+      "?? \"Sensor Codes With Buzzer With ESP8266/\""
     ],
     "error": ""
   },
