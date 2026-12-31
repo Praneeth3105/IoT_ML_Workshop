@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T05:33:57.265Z",
-  "generatedAtEpochMs": 1798608837265,
+  "generatedAt": "2026-12-31T15:53:07.834Z",
+  "generatedAtEpochMs": 1798732387834,
   "generator": {
     "name": "Code Janitor",
     "feature": "workspace-memory"
@@ -36,7 +36,7 @@
           "count": 5
         },
         {
-          "name": "ESP32_Three_Sensor_Live_Dashboards",
+          "name": "Sensors Code With ESP32",
           "count": 4
         },
         {
@@ -91,33 +91,9 @@
           "isKeyFile": false
         },
         {
-          "path": "Day 1 – Internet of Things_ Fundamentals and Hands-on ESP32.pptx",
+          "path": "Internet of Things  Fundamentals and Hands-on ESP32.pptx",
           "topLevelArea": "[root]",
           "extension": ".pptx",
-          "isKeyFile": false
-        },
-        {
-          "path": "ESP32_Three_Sensor_Live_Dashboards/DHT11_Live_Dashboard/DHT11_Live_Dashboard.ino",
-          "topLevelArea": "ESP32_Three_Sensor_Live_Dashboards",
-          "extension": ".ino",
-          "isKeyFile": false
-        },
-        {
-          "path": "ESP32_Three_Sensor_Live_Dashboards/README.txt",
-          "topLevelArea": "ESP32_Three_Sensor_Live_Dashboards",
-          "extension": ".txt",
-          "isKeyFile": false
-        },
-        {
-          "path": "ESP32_Three_Sensor_Live_Dashboards/Soil_Moisture_Live_Dashboard/Soil_Moisture_Live_Dashboard.ino",
-          "topLevelArea": "ESP32_Three_Sensor_Live_Dashboards",
-          "extension": ".ino",
-          "isKeyFile": false
-        },
-        {
-          "path": "ESP32_Three_Sensor_Live_Dashboards/Ultrasonic_Live_Dashboard/Ultrasonic_Live_Dashboard.ino",
-          "topLevelArea": "ESP32_Three_Sensor_Live_Dashboards",
-          "extension": ".ino",
           "isKeyFile": false
         },
         {
@@ -165,6 +141,30 @@
         {
           "path": "Node MCU Codes/NodeMCU_Ultrasonic_Live_Dashboard/NodeMCU_Ultrasonic_Live_Dashboard.ino",
           "topLevelArea": "Node MCU Codes",
+          "extension": ".ino",
+          "isKeyFile": false
+        },
+        {
+          "path": "Sensors Code With ESP32/DHT11_Live_Dashboard/DHT11_Live_Dashboard.ino",
+          "topLevelArea": "Sensors Code With ESP32",
+          "extension": ".ino",
+          "isKeyFile": false
+        },
+        {
+          "path": "Sensors Code With ESP32/README.txt",
+          "topLevelArea": "Sensors Code With ESP32",
+          "extension": ".txt",
+          "isKeyFile": false
+        },
+        {
+          "path": "Sensors Code With ESP32/Soil_Moisture_Live_Dashboard/Soil_Moisture_Live_Dashboard.ino",
+          "topLevelArea": "Sensors Code With ESP32",
+          "extension": ".ino",
+          "isKeyFile": false
+        },
+        {
+          "path": "Sensors Code With ESP32/Ultrasonic_Live_Dashboard/Ultrasonic_Live_Dashboard.ino",
+          "topLevelArea": "Sensors Code With ESP32",
           "extension": ".ino",
           "isKeyFile": false
         },
@@ -266,25 +266,22 @@
   "git": {
     "available": true,
     "branch": "main",
-    "headSummary": "2026-12-30 8d3ed30 Banner",
-    "statusSummary": "3 modifieds, 5 deleteds, 1 untracked",
-    "changedFileCount": 9,
+    "headSummary": "2026-12-30 86e7d13 Name Change",
+    "statusSummary": "1 modified, 4 deleteds, 1 untracked",
+    "changedFileCount": 6,
     "statusLines": [
-      "D IoT_ML_All_In_One.ipynb",
-      "D IoT_ML_Visual_Predictions.ipynb",
-      "D dht11.csv",
-      "M graphify-out/WORKSPACE_MEMORY.md",
-      "D soil.csv",
-      "D ultrasonic.csv",
-      "M workspace.json",
-      "M workspacememory.md",
-      "?? \"ML & Tiny ML/\""
+      "D ESP32_Three_Sensor_Live_Dashboards/DHT11_Live_Dashboard/DHT11_Live_Dashboard.ino",
+      "D ESP32_Three_Sensor_Live_Dashboards/README.txt",
+      "D ESP32_Three_Sensor_Live_Dashboards/Soil_Moisture_Live_Dashboard/Soil_Moisture_Live_Dashboard.ino",
+      "D ESP32_Three_Sensor_Live_Dashboards/Ultrasonic_Live_Dashboard/Ultrasonic_Live_Dashboard.ino",
+      "M \"With Buzzer/Ultrasonic_Buzzer/Ultrasonic_Buzzer.ino\"",
+      "?? \"Sensors Code With ESP32/\""
     ],
     "error": ""
   },
   "github": {
     "available": true,
-    "summary": "GitHub Repository: Praneeth3105/IoT_ML_Workshop\nVisibility: public | Default branch: main\nStars: 0 | Forks: 0 | Open issues: 0\n\nLatest commit on main:\n- 8d3ed30 by Praneeth3105 on 2026-12-30\n  Banner\n\nURL: https://github.com/Praneeth3105/IoT_ML_Workshop"
+    "summary": "GitHub Repository: Praneeth3105/IoT_ML_Workshop\nVisibility: public | Default branch: main\nStars: 0 | Forks: 0 | Open issues: 0\n\nLatest commit on main:\n- 86e7d13 by Praneeth3105 on 2026-12-30\n  Name Change\n\nURL: https://github.com/Praneeth3105/IoT_ML_Workshop"
   },
   "graphify": {
     "reportAvailable": false,

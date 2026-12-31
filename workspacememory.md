@@ -1,6 +1,6 @@
 # Workspace Memory
 This file is maintained automatically by Code Janitor so Claude, Codex, Bob, and any other AI agent can reuse repo context without rescanning everything from scratch.
-Generated: 2026-12-30T05:33:57.265Z
+Generated: 2026-12-31T15:53:07.834Z
 Workspace: IoT_ML_Workshop
 Workspace root: d:\IoT_ML_Workshop
 Refresh reason: startup
@@ -24,7 +24,7 @@ Structured manifest: workspace.json
 ## Current Workspace
 - Active file: No active file detected
 - Tracked files in snapshot: 21
-- Top-level areas: [root] (6), ML & Tiny ML (5), ESP32_Three_Sensor_Live_Dashboards (4), Node MCU Codes (3), With Buzzer (3)
+- Top-level areas: [root] (6), ML & Tiny ML (5), Sensors Code With ESP32 (4), Node MCU Codes (3), With Buzzer (3)
 - Primary file types: .ino (9), .csv (3), .ipynb (2), .pptx (2), .docx (1), .jpeg (1), .json (1), .md (1)
 - Key files: none detected
 ## Package Snapshot
@@ -33,7 +33,7 @@ Structured manifest: workspace.json
 - Logged change events: 1
 - Change mix: rename (1)
 - Remembered file snapshots: 1
-- Working tree summary: 3 modifieds, 5 deleteds, 1 untracked
+- Working tree summary: 1 modified, 4 deleteds, 1 untracked
 ## Tracked Snapshots
 - Banner.jpeg | 0 lines | 0 chars | hash unknown
   Last snapshot: 2026-12-28T04:08:43.197Z
@@ -50,17 +50,14 @@ Structured manifest: workspace.json
 
 ## Git Snapshot
 - Branch: main
-- HEAD: 2026-12-30 8d3ed30 Banner
-- Working tree summary: 3 modifieds, 5 deleteds, 1 untracked
-- D IoT_ML_All_In_One.ipynb
-- D IoT_ML_Visual_Predictions.ipynb
-- D dht11.csv
-- M graphify-out/WORKSPACE_MEMORY.md
-- D soil.csv
-- D ultrasonic.csv
-- M workspace.json
-- M workspacememory.md
-- ?? "ML & Tiny ML/"
+- HEAD: 2026-12-30 86e7d13 Name Change
+- Working tree summary: 1 modified, 4 deleteds, 1 untracked
+- D ESP32_Three_Sensor_Live_Dashboards/DHT11_Live_Dashboard/DHT11_Live_Dashboard.ino
+- D ESP32_Three_Sensor_Live_Dashboards/README.txt
+- D ESP32_Three_Sensor_Live_Dashboards/Soil_Moisture_Live_Dashboard/Soil_Moisture_Live_Dashboard.ino
+- D ESP32_Three_Sensor_Live_Dashboards/Ultrasonic_Live_Dashboard/Ultrasonic_Live_Dashboard.ino
+- M "With Buzzer/Ultrasonic_Buzzer/Ultrasonic_Buzzer.ino"
+- ?? "Sensors Code With ESP32/"
 
 ## GitHub Snapshot
 GitHub Repository: Praneeth3105/IoT_ML_Workshop
@@ -68,8 +65,8 @@ Visibility: public | Default branch: main
 Stars: 0 | Forks: 0 | Open issues: 0
 
 Latest commit on main:
-- 8d3ed30 by Praneeth3105 on 2026-12-30
-  Banner
+- 86e7d13 by Praneeth3105 on 2026-12-30
+  Name Change
 
 URL: https://github.com/Praneeth3105/IoT_ML_Workshop
 
