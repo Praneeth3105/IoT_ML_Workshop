@@ -1,6 +1,6 @@
 # Workspace Memory
 This file is maintained automatically by Code Janitor so Claude, Codex, Bob, and any other AI agent can reuse repo context without rescanning everything from scratch.
-Generated: 2026-12-31T15:55:35.829Z
+Generated: 2026-12-31T15:56:25.306Z
 Workspace: IoT_ML_Workshop
 Workspace root: d:\IoT_ML_Workshop
 Refresh reason: tracked-change
@@ -16,11 +16,11 @@ Structured manifest: workspace.json
 - Audience: any AI agent working in this repository can treat this file as the current handoff ledger.
 - Graphify report: not available yet
 - Graphify graph: not available yet
-- Last activity: 2026-12-31T15:55:33.851Z
+- Last activity: 2026-12-31T15:56:23.494Z
 ## Workspace Focus
 - Active file in focus: No active file detected
-- Hottest files right now: Banner.jpeg (1), Sensor Codes With Buzzer With ESP8266 (1)
-- Suggested starting points: Banner.jpeg, Sensor Codes With Buzzer With ESP8266
+- Hottest files right now: Banner.jpeg (1), Sensor Codes With Buzzer With ESP8266 (1), Sensor Codes With Buzzer With ESP8266/DHT11 (1), Sensor Codes With Buzzer With ESP8266/Soil_Moisture (1)
+- Suggested starting points: Banner.jpeg, Sensor Codes With Buzzer With ESP8266, Sensor Codes With Buzzer With ESP8266/DHT11, Sensor Codes With Buzzer With ESP8266/Soil_Moisture, Sensor Codes With Buzzer With ESP8266/Ultrasonic
 ## Current Workspace
 - Active file: No active file detected
 - Tracked files in snapshot: 21
@@ -30,16 +30,25 @@ Structured manifest: workspace.json
 ## Package Snapshot
 - Package metadata unavailable: package.json was not found.
 ## Current Stack
-- Logged change events: 2
-- Change mix: rename (2)
+- Logged change events: 5
+- Change mix: rename (5)
 - Remembered file snapshots: 1
-- Working tree summary: 3 deleteds, 1 untracked
+- Working tree summary: 3 modifieds, 3 deleteds, 3 untrackeds
 ## Tracked Snapshots
 - Banner.jpeg | 0 lines | 0 chars | hash unknown
   Last snapshot: 2026-12-28T04:08:43.197Z
   Preview: "Binary or large file; content preview omitted."
 
 ## Recent Changes
+### 2026-12-31T15:56:23.494Z | renamed | Sensor Codes With Buzzer With ESP8266/Ultrasonic_Buzzer -> Sensor Codes With Buzzer With ESP8266/Ultrasonic
+- Summary: Renamed file.
+
+### 2026-12-31T15:56:17.620Z | renamed | Sensor Codes With Buzzer With ESP8266/Soil_Moisture_Buzzer -> Sensor Codes With Buzzer With ESP8266/Soil_Moisture
+- Summary: Renamed file.
+
+### 2026-12-31T15:56:09.261Z | renamed | Sensor Codes With Buzzer With ESP8266/DHT11_Buzzer -> Sensor Codes With Buzzer With ESP8266/DHT11
+- Summary: Renamed file.
+
 ### 2026-12-31T15:55:33.851Z | renamed | With Buzzer -> Sensor Codes With Buzzer With ESP8266
 - Summary: Renamed file.
 
@@ -51,15 +60,23 @@ Structured manifest: workspace.json
 ## Hot Files
 - Banner.jpeg (1 tracked changes)
 - Sensor Codes With Buzzer With ESP8266 (1 tracked changes)
+- Sensor Codes With Buzzer With ESP8266/DHT11 (1 tracked changes)
+- Sensor Codes With Buzzer With ESP8266/Soil_Moisture (1 tracked changes)
+- Sensor Codes With Buzzer With ESP8266/Ultrasonic (1 tracked changes)
 
 ## Git Snapshot
 - Branch: main
-- HEAD: 2026-12-31 6847517 Folder
-- Working tree summary: 3 deleteds, 1 untracked
-- D "With Buzzer/DHT11_Buzzer/DHT11_Buzzer.ino"
-- D "With Buzzer/Soil_Moisture_Buzzer/Soil_Moisture_Buzzer.ino"
-- D "With Buzzer/Ultrasonic_Buzzer/Ultrasonic_Buzzer.ino"
-- ?? "Sensor Codes With Buzzer With ESP8266/"
+- HEAD: 2026-12-31 289a9d5 Buzzer Codes
+- Working tree summary: 3 modifieds, 3 deleteds, 3 untrackeds
+- D "Sensor Codes With Buzzer With ESP8266/DHT11_Buzzer/DHT11_Buzzer.ino"
+- D "Sensor Codes With Buzzer With ESP8266/Soil_Moisture_Buzzer/Soil_Moisture_Buzzer.ino"
+- D "Sensor Codes With Buzzer With ESP8266/Ultrasonic_Buzzer/Ultrasonic_Buzzer.ino"
+- M graphify-out/WORKSPACE_MEMORY.md
+- M workspace.json
+- M workspacememory.md
+- ?? "Sensor Codes With Buzzer With ESP8266/DHT11/"
+- ?? "Sensor Codes With Buzzer With ESP8266/Soil_Moisture/"
+- ?? "Sensor Codes With Buzzer With ESP8266/Ultrasonic/"
 
 ## GitHub Snapshot
 GitHub Repository: Praneeth3105/IoT_ML_Workshop

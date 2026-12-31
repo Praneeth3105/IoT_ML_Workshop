@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T15:55:35.829Z",
-  "generatedAtEpochMs": 1798732535829,
+  "generatedAt": "2026-12-31T15:56:25.306Z",
+  "generatedAtEpochMs": 1798732585306,
   "generator": {
     "name": "Code Janitor",
     "feature": "workspace-memory"
@@ -23,7 +23,10 @@
     },
     "suggestedStartingPoints": [
       "Banner.jpeg",
-      "Sensor Codes With Buzzer With ESP8266"
+      "Sensor Codes With Buzzer With ESP8266",
+      "Sensor Codes With Buzzer With ESP8266/DHT11",
+      "Sensor Codes With Buzzer With ESP8266/Soil_Moisture",
+      "Sensor Codes With Buzzer With ESP8266/Ultrasonic"
     ],
     "stats": {
       "totalFiles": 21,
@@ -128,19 +131,19 @@
           "isKeyFile": false
         },
         {
-          "path": "Sensor Codes With Buzzer With ESP8266/DHT11_Buzzer/DHT11_Buzzer.ino",
+          "path": "Sensor Codes With Buzzer With ESP8266/DHT11/DHT11_Buzzer.ino",
           "topLevelArea": "Sensor Codes With Buzzer With ESP8266",
           "extension": ".ino",
           "isKeyFile": false
         },
         {
-          "path": "Sensor Codes With Buzzer With ESP8266/Soil_Moisture_Buzzer/Soil_Moisture_Buzzer.ino",
+          "path": "Sensor Codes With Buzzer With ESP8266/Soil_Moisture/Soil_Moisture_Buzzer.ino",
           "topLevelArea": "Sensor Codes With Buzzer With ESP8266",
           "extension": ".ino",
           "isKeyFile": false
         },
         {
-          "path": "Sensor Codes With Buzzer With ESP8266/Ultrasonic_Buzzer/Ultrasonic_Buzzer.ino",
+          "path": "Sensor Codes With Buzzer With ESP8266/Ultrasonic/Ultrasonic_Buzzer.ino",
           "topLevelArea": "Sensor Codes With Buzzer With ESP8266",
           "extension": ".ino",
           "isKeyFile": false
@@ -219,14 +222,14 @@
     "error": "package.json was not found."
   },
   "currentStack": {
-    "lastActivityAt": "2026-12-31T15:55:33.851Z",
-    "trackedChangeCount": 2,
+    "lastActivityAt": "2026-12-31T15:56:23.494Z",
+    "trackedChangeCount": 5,
     "trackedFileSnapshotCount": 1,
     "changeTypeCounts": {
       "save": 0,
       "create": 0,
       "delete": 0,
-      "rename": 2
+      "rename": 5
     }
   },
   "trackedSnapshots": [
@@ -240,6 +243,39 @@
     }
   ],
   "recentChanges": [
+    {
+      "type": "rename",
+      "path": "Sensor Codes With Buzzer With ESP8266/Ultrasonic_Buzzer",
+      "toPath": "Sensor Codes With Buzzer With ESP8266/Ultrasonic",
+      "summary": "Renamed file.",
+      "recordedAt": "2026-12-31T15:56:23.494Z",
+      "recordedAtEpochMs": 1798732583494,
+      "before": null,
+      "after": null,
+      "diff": null
+    },
+    {
+      "type": "rename",
+      "path": "Sensor Codes With Buzzer With ESP8266/Soil_Moisture_Buzzer",
+      "toPath": "Sensor Codes With Buzzer With ESP8266/Soil_Moisture",
+      "summary": "Renamed file.",
+      "recordedAt": "2026-12-31T15:56:17.620Z",
+      "recordedAtEpochMs": 1798732577620,
+      "before": null,
+      "after": null,
+      "diff": null
+    },
+    {
+      "type": "rename",
+      "path": "Sensor Codes With Buzzer With ESP8266/DHT11_Buzzer",
+      "toPath": "Sensor Codes With Buzzer With ESP8266/DHT11",
+      "summary": "Renamed file.",
+      "recordedAt": "2026-12-31T15:56:09.261Z",
+      "recordedAtEpochMs": 1798732569261,
+      "before": null,
+      "after": null,
+      "diff": null
+    },
     {
       "type": "rename",
       "path": "With Buzzer",
@@ -277,19 +313,36 @@
     {
       "filePath": "Sensor Codes With Buzzer With ESP8266",
       "count": 1
+    },
+    {
+      "filePath": "Sensor Codes With Buzzer With ESP8266/DHT11",
+      "count": 1
+    },
+    {
+      "filePath": "Sensor Codes With Buzzer With ESP8266/Soil_Moisture",
+      "count": 1
+    },
+    {
+      "filePath": "Sensor Codes With Buzzer With ESP8266/Ultrasonic",
+      "count": 1
     }
   ],
   "git": {
     "available": true,
     "branch": "main",
-    "headSummary": "2026-12-31 6847517 Folder",
-    "statusSummary": "3 deleteds, 1 untracked",
-    "changedFileCount": 4,
+    "headSummary": "2026-12-31 289a9d5 Buzzer Codes",
+    "statusSummary": "3 modifieds, 3 deleteds, 3 untrackeds",
+    "changedFileCount": 9,
     "statusLines": [
-      "D \"With Buzzer/DHT11_Buzzer/DHT11_Buzzer.ino\"",
-      "D \"With Buzzer/Soil_Moisture_Buzzer/Soil_Moisture_Buzzer.ino\"",
-      "D \"With Buzzer/Ultrasonic_Buzzer/Ultrasonic_Buzzer.ino\"",
-      "?? \"Sensor Codes With Buzzer With ESP8266/\""
+      "D \"Sensor Codes With Buzzer With ESP8266/DHT11_Buzzer/DHT11_Buzzer.ino\"",
+      "D \"Sensor Codes With Buzzer With ESP8266/Soil_Moisture_Buzzer/Soil_Moisture_Buzzer.ino\"",
+      "D \"Sensor Codes With Buzzer With ESP8266/Ultrasonic_Buzzer/Ultrasonic_Buzzer.ino\"",
+      "M graphify-out/WORKSPACE_MEMORY.md",
+      "M workspace.json",
+      "M workspacememory.md",
+      "?? \"Sensor Codes With Buzzer With ESP8266/DHT11/\"",
+      "?? \"Sensor Codes With Buzzer With ESP8266/Soil_Moisture/\"",
+      "?? \"Sensor Codes With Buzzer With ESP8266/Ultrasonic/\""
     ],
     "error": ""
   },
